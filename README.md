@@ -23,8 +23,8 @@ Amount ₹10,000 to ₹1,00,00,000; rate 0 to 30%; tenure 1 to 30 whole years.
     npm run build
 
 ## Links
-- Live demo: add after deploying
-- Repository: add your GitHub URL
+- Live demo: [loanwise](https://loanwise-nine.vercel.app/)
+- Repository: [GITHUB REPO](https://github.com/sushantshinde7/loanwise)
 
 ## Disclaimer
 Estimates only. Actual loan terms, fees, taxes and lender charges may vary.
