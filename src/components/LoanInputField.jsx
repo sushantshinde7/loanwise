@@ -7,6 +7,7 @@ export default function LoanInputField({ name, icon: Icon, value, onChange }) {
   const number = toNumber(value);
   const slider = value && Number.isFinite(number) ? Math.min(max, Math.max(min, number)) : min;
   const fill = ((slider - min) / (max - min)) * 100;
+  const unit = name === 'years' && number === 1 ? 'year' : suffix;
 
   return (
     <div className="field">
@@ -27,7 +28,7 @@ export default function LoanInputField({ name, icon: Icon, value, onChange }) {
             aria-describedby={`${name}-note`}
             onChange={(e) => onChange(name, e.target.value)}
           />
-          {suffix && <span>{suffix}</span>}
+          {unit && <span>{unit}</span>}
         </div>
       </div>
       <input
