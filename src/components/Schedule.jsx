@@ -7,7 +7,14 @@ export default function Schedule({ principal, rate, years }) {
       <summary>Year-by-year repayment schedule</summary>
       <div className="scroll">
         <table>
-          <thead><tr><th>Year</th><th>Principal paid</th><th>Interest paid</th><th>Balance left</th></tr></thead>
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Principal paid</th>
+              <th>Interest paid</th>
+              <th>Balance left</th>
+            </tr>
+          </thead>
           <tbody>
             {yearlySchedule(principal, rate, years).map((row) => (
               <tr key={row.year}>
